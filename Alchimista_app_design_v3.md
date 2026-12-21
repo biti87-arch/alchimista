@@ -1,6 +1,6 @@
-# App «Alchimista» — design doc v2
+# App «Alchimista» — design doc v3
 
-Data: 13/10/2026 · Repo: `biti87-arch/alchimista` · Fonte dati: `Alchimista_v2.4.1_FINALE.docx`
+Data: 21/12/2026 · Repo: `biti87-arch/alchimista` · Fonte dati: `Alchimista_v2.4.5_FINALE.docx`
 
 ## STATO LAVORO
 
@@ -10,6 +10,12 @@ Data: 13/10/2026 · Repo: `biti87-arch/alchimista` · Fonte dati: `Alchimista_v2
 - ✅ Parser del manuale (docx → txt/json → `alchimista.json`, 13/10/2026)
 - ✅ Pagina HTML da provare (13/10/2026) — ⬜ prova di Massy
 - ⬜ APK (Capacitor) e Windows (Electron): si compilano dai workflow a ogni push su `main`
+
+## Aggiornamento del 21/12/2026 (manuale 2.4.5)
+
+- **Bomba «Warp» → «Vuoto»** (decisione di Massy del 17/11/2026). Il Vol. 2 2.5.23 e il singolo 2.4.5 scrivono ancora «Warp»: il nome si cambia in `RINOMINA_BOMBE` di `parse_alchimista.py`, da togliere quando il manuale è corretto. Ingredienti ed effetti non cambiano.
+- **Personaggi salvati**: `aggiornaNomi` in `template.html` converte all'apertura le formule, gli oggetti in borsa e le bombe diluite con il nome vecchio.
+- **Dal manuale 2.4.5**: dote nuova Famiglio tumorale (mutageni, solo testo); Fede tossica con Devozione ad Achaekek o a Calistria; asterisco tolto da Ragnatela.
 
 ## Decisioni
 

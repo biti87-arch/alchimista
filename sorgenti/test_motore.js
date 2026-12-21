@@ -92,6 +92,11 @@ eq(M.curaInfo(S({ liv: 20 }), M.mutagenoInfo(S({ liv: 20 }), 'Curativo', '5.0').
 eq(M.contatori(S({ liv: 9, int: 3, arch: 'Fulminatore' })).map(x => x.k), ['inibitori', 'bioreazione', 'arco'], 'contatori fulminatore 9°');
 eq(M.attaccoFurtivo(S({ liv: 18, arch: 'Toxicator' })), 5, 'attacco furtivo 18°');
 
+// manuale 2.4.5: bomba del Vuoto (ex Warp) e dote Famiglio tumorale
+eq([!!M.bomba('Vuoto'), !!M.bomba('Warp')], [true, false], 'bomba Vuoto');
+eq(M.tipoDanno(M.bomba('Vuoto')), 'contundenti', 'danno della bomba Vuoto');
+eq([M.requisiti(S({ liv: 1, campo: 'mutagenista' }), M.dote('Famiglio tumorale')).ok, M.requisiti(S({ liv: 1, campo: 'bombarolo' }), M.dote('Famiglio tumorale')).ok], [true, false], 'requisiti di Famiglio tumorale');
+
 // tutti i mutageni, bombe e veleni si calcolano senza errori a tutti i livelli
 let n = 0;
 for (let liv = 1; liv <= 20; liv++) {

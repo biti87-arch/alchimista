@@ -23,4 +23,4 @@ Le icone si rigenerano con `python3 sorgenti/icone.py`.
 - `sorgenti/template.html`: interfaccia; `build.py` inserisce motore e dati.
 
 ## Decisioni di design
-Vedi `Alchimista_app_design_v2.md`.
+Vedi `Alchimista_app_design_v3.md`.

@@ -174,8 +174,18 @@ function esempio() {
     opz: { diluite: ['Incendiaria'] } });
   return s;
 }
+// nomi cambiati nel manuale: i personaggi salvati si aggiornano all'apertura (chiavi 'B|nome|livello' e nomi delle bombe diluite)
+const BOMBE_RINOMINATE = { Warp: 'Vuoto' };
+function aggiornaNomi(x, campo) {
+  if (Array.isArray(x)) return x.map(v => aggiornaNomi(v, campo));
+  if (x && typeof x === 'object') { for (const k of Object.keys(x)) x[k] = aggiornaNomi(x[k], k); return x; }
+  if (typeof x !== 'string') return x;
+  const p = x.split('|');
+  if (p[0] === 'B' && p.length === 3 && BOMBE_RINOMINATE[p[1]]) return ['B', BOMBE_RINOMINATE[p[1]], p[2]].join('|');
+  return campo === 'diluite' && BOMBE_RINOMINATE[x] ? BOMBE_RINOMINATE[x] : x;
+}
 let G;
-try { const r = localStorage.getItem(KEY); if (r) G = JSON.parse(r); } catch (e) { G = null; }
+try { const r = localStorage.getItem(KEY); if (r) G = aggiornaNomi(JSON.parse(r)); } catch (e) { G = null; }
 if (!G || !G.pg || !G.pg[G.attivo]) { const s = esempio(); G = { attivo: s.id, pg: { [s.id]: s }, tab: 'scheda' }; }
 let S = G.pg[G.attivo];
 const UI = { filtroDoti: 'tutte', cercaDoti: '', soloDisp: true, cercaMut: '', man: 'tutto', cercaMan: '', prep: null, rapida: null, conferma: null, inocula: {}, bersaglio: {}, gas: {} };

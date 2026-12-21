@@ -455,6 +455,16 @@ for ar in archetipi:
 def tabelle_in(a, b):
     return [T[i] for i in range(a, b) if P[i]['c']]
 
+# ---------- correzioni decise ma non ancora nel manuale ----------
+# {nome nel manuale: nome nell'app}; una voce che il manuale ha già corretto viene segnalata: va tolta da qui
+RINOMINA_BOMBE = {'Warp': 'Vuoto'}   # Massy, 17/11/2026: il Warp diventa il Vuoto
+for vecchio, nuovo in RINOMINA_BOMBE.items():
+    trovate = [b for b in bombe if b['nome'] == vecchio]
+    for b in trovate:
+        b['nome'] = nuovo
+    if len(trovate) != 1:
+        ERR.append(f'bomba {vecchio}: trovata {len(trovate)} volte, controllare RINOMINA_BOMBE')
+
 # ---------- controlli ----------
 for d in doti:
     pulisci(d['testo'])
@@ -469,7 +479,7 @@ for s, d in scoperte.items():
         for n in d[c]['doti']:
             if n not in nomi_doti:
                 ERR.append(f'scoperta {s} {c}: dote sconosciuta {n}')
-if len(doti) != 64:
+if len(doti) != 65:
     ERR.append(f'doti: {len(doti)}')
 nv = sum(len(x['versioni']) for x in mut)
 if nv != len(tabm):

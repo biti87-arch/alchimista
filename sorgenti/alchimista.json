@@ -1,5 +1,5 @@
 {
- "fonte": "Alchimista_v2.4.3_FINALE.docx",
+ "fonte": "Alchimista_v2.4.5_FINALE.docx",
  "tabella": [
   {
    "liv": 1,
@@ -715,7 +715,7 @@
    ]
   },
   {
-   "nome": "Warp",
+   "nome": "Vuoto",
    "ingr": "salgemma + acqua santa",
    "testo": [
     "La bomba infligge danni contundenti. Contro gli esterni i dadi di danno lanciati sono aumentati di una categoria (d8→d10). Se il dado è già un d12, ripete invece i risultati di 1."
@@ -2992,7 +2992,7 @@
     {
      "v": "1.0",
      "liv": 1,
-     "testo": "Alla creazione del mutageno si deve scegliere tra bene, male, caos, legge. Il fruitore ottiene benefici contro le creature e gli effetti con l’allineamento scelto, e nello specifico: bonus di deviazione +2 alla CA e bonus di resistenza +2 ai Tiri Salvezza contro gli attacchi compiuti dalle creature. In aggiunta, il fruitore riceve immediatamente un altro Tiro Salvezza (se ne è concesso uno all'inizio) contro qualsiasi incantesimo o effetto in grado di possedere o di esercitare un controllo mentale. Questo Tiro Salvezza viene effettuato con bonus morale +2, usando la stessa CD dell'effetto originale. Se il tiro ha successo, questi effetti vengono soppressi per la durata del mutageno. Mentre si trova sotto l'effetto di questo mutageno, il fruitore ottiene immunità a qualunque nuovo tentativo di comandarlo mentalmente o di possederlo. Questo mutageno non espelle una forza che controlla (come un fantasma o un incantatore che usi Possessione*), ma gli impedisce di controllare il fruitore. L’effetto dura 1 minuto per livello.",
+     "testo": "Alla creazione del mutageno si deve scegliere tra bene, male, caos, legge. Il fruitore ottiene benefici contro le creature e gli effetti con l’allineamento scelto, e nello specifico: bonus di deviazione +2 alla CA e bonus di resistenza +2 ai Tiri Salvezza contro gli attacchi compiuti dalle creature. In aggiunta, il fruitore riceve immediatamente un altro Tiro Salvezza (se ne è concesso uno all'inizio) contro qualsiasi incantesimo o effetto in grado di possedere o di esercitare un controllo mentale. Questo Tiro Salvezza viene effettuato con bonus morale +2, usando la stessa CD dell'effetto originale. Se il tiro ha successo, questi effetti vengono soppressi per la durata del mutageno. Mentre si trova sotto l'effetto di questo mutageno, il fruitore ottiene immunità a qualunque nuovo tentativo di comandarlo mentalmente o di possederlo. Questo mutageno non espelle una forza che controlla (come un fantasma o un incantatore che usi Possessione), ma gli impedisce di controllare il fruitore. L’effetto dura 1 minuto per livello.",
      "tag": [],
      "durata": {
       "q": 1,
@@ -3390,7 +3390,7 @@
     {
      "v": "",
      "liv": 8,
-     "testo": "Il fruitore può muoversi e attaccare normalmente per tutta la durata, anche se si trova sotto l’effetto di un incantesimo che normalmente gli renderebbe il movimento impossibile, come Lentezza, Nebbia solida, Paralisi o Ragnatela*. Il fruitore resiste automaticamente a qualsiasi manovra di Lottare e supera tutte le manovre di Lottare o di Artista della fuga per non essere più in lotta o immobilizzato. Il fruitore può anche muoversi e attaccare normalmente sott’acqua. L’effetto dura 10 minuti per livello.",
+     "testo": "Il fruitore può muoversi e attaccare normalmente per tutta la durata, anche se si trova sotto l’effetto di un incantesimo che normalmente gli renderebbe il movimento impossibile, come Lentezza, Nebbia solida, Paralisi o Ragnatela. Il fruitore resiste automaticamente a qualsiasi manovra di Lottare e supera tutte le manovre di Lottare o di Artista della fuga per non essere più in lotta o immobilizzato. Il fruitore può anche muoversi e attaccare normalmente sott’acqua. L’effetto dura 10 minuti per livello.",
      "tag": [
       "concentrato"
      ],
@@ -5015,12 +5015,43 @@
    "esclusiva": null
   },
   {
+   "nome": "Famiglio tumorale",
+   "cat": "mutageni",
+   "mod": null,
+   "pot": null,
+   "req": {
+    "testo": "Alchimista mutagenista di 1° livello.",
+    "alt": [
+     {
+      "campo": "mutagenista",
+      "liv": 1
+     }
+    ],
+    "doti": [],
+    "altro": [],
+    "arch": null,
+    "no_arch": null,
+    "n_pot": 0
+   },
+   "testo": [
+    "L’alchimista fa crescere sul proprio corpo, di solito sulla schiena o sul ventre, un tumore di taglia minuscola. Come azione standard il tumore si stacca e si muove come una creatura indipendente, con l’aspetto di un animale intelligente non volante di taglia minuscola scelto quando si seleziona la dote; come azione standard può riattaccarsi all’alchimista. Attaccato o staccato, il tumore è il famiglio dell’alchimista e, finché è attaccato, ha Guarigione rapida 5.",
+    "Il famiglio tumorale ha le statistiche e le capacità speciali del famiglio dell’arcanista (vedi privilegi di classe dell’arcanista), con il livello di alchimista al posto del livello di arcanista; non ottiene Vettore arcano né Serbatoio vivente. I mutageni dell’alchimista contano come incantesimi per Condividere incantesimi e Trasmettere incantesimi a contatto.",
+    "Se il famiglio tumorale muore o va perduto, l’alchimista può farne crescere uno nuovo dopo una settimana, con un rituale di 8 ore del valore di 200 mo per livello di alchimista."
+   ],
+   "speciale": [
+    "Con questa dote l’alchimista può scegliere il talento Muori per il tuo padrone (vedi Volume 5 – Libro dei Talenti)."
+   ],
+   "eccezione": [],
+   "multipla": false,
+   "esclusiva": null
+  },
+  {
    "nome": "Fede tossica",
    "cat": "veleni",
    "mod": null,
    "pot": null,
    "req": {
-    "testo": "Alchimista tossicologo di 10° livello; Devozione a Morathi o a Khaine (vedi Volume 3 – Divinità).",
+    "testo": "Alchimista tossicologo di 10° livello; Devozione ad Achaekek o a Calistria (vedi Volume 3 – Divinità).",
     "alt": [
      {
       "campo": "tossicologo",
@@ -5029,7 +5060,7 @@
     ],
     "doti": [],
     "altro": [
-     "Devozione a Morathi o a Khaine (vedi Volume 3 – Divinità)"
+     "Devozione ad Achaekek o a Calistria (vedi Volume 3 – Divinità)"
     ],
     "arch": null,
     "no_arch": null,

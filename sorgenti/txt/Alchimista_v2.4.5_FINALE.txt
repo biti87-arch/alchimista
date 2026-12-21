@@ -6,7 +6,7 @@
 
 Alchimista
 Accademie, club e organizzazioni varie
-Vol. 2 — Classi   ·   Revisione 2.4.3
+Vol. 2 — Classi   ·   Revisione 2.4.5
 “E’ solo una punturina Slappen… Fidati, non ti farà nulla. Nulla…”
 − Kriknak Moulder
 
@@ -643,7 +643,7 @@ Il corpo del fruitore assume tratti bestiali: ottiene un morso (1d6, taglia medi
 Presciente (Liv. 10)
 Il fruitore percepisce le intenzioni altrui un istante prima che si concretizzino: ottiene bonus cognitivo +4 alla CA e ai Tiri Salvezza su Riflessi, non può essere colto alla sprovvista né fiancheggiato e conserva il bonus di Destrezza alla CA anche contro attacchi di creature invisibili. L’effetto dura 1 minuto per livello.
 Protettivo (Liv. 1, 4)
-1.0: Alla creazione del mutageno si deve scegliere tra bene, male, caos, legge. Il fruitore ottiene benefici contro le creature e gli effetti con l’allineamento scelto, e nello specifico: bonus di deviazione +2 alla CA e bonus di resistenza +2 ai Tiri Salvezza contro gli attacchi compiuti dalle creature. In aggiunta, il fruitore riceve immediatamente un altro Tiro Salvezza (se ne è concesso uno all'inizio) contro qualsiasi incantesimo o effetto in grado di possedere o di esercitare un controllo mentale. Questo Tiro Salvezza viene effettuato con bonus morale +2, usando la stessa CD dell'effetto originale. Se il tiro ha successo, questi effetti vengono soppressi per la durata del mutageno. Mentre si trova sotto l'effetto di questo mutageno, il fruitore ottiene immunità a qualunque nuovo tentativo di comandarlo mentalmente o di possederlo. Questo mutageno non espelle una forza che controlla (come un fantasma o un incantatore che usi Possessione*), ma gli impedisce di controllare il fruitore. L’effetto dura 1 minuto per livello.
+1.0: Alla creazione del mutageno si deve scegliere tra bene, male, caos, legge. Il fruitore ottiene benefici contro le creature e gli effetti con l’allineamento scelto, e nello specifico: bonus di deviazione +2 alla CA e bonus di resistenza +2 ai Tiri Salvezza contro gli attacchi compiuti dalle creature. In aggiunta, il fruitore riceve immediatamente un altro Tiro Salvezza (se ne è concesso uno all'inizio) contro qualsiasi incantesimo o effetto in grado di possedere o di esercitare un controllo mentale. Questo Tiro Salvezza viene effettuato con bonus morale +2, usando la stessa CD dell'effetto originale. Se il tiro ha successo, questi effetti vengono soppressi per la durata del mutageno. Mentre si trova sotto l'effetto di questo mutageno, il fruitore ottiene immunità a qualunque nuovo tentativo di comandarlo mentalmente o di possederlo. Questo mutageno non espelle una forza che controlla (come un fantasma o un incantatore che usi Possessione), ma gli impedisce di controllare il fruitore. L’effetto dura 1 minuto per livello.
 2.0: Come la versione 1.0 ma diventa [concentrato] e ha una durata di 10 minuti.
 Protezione corporea (Liv. 4)
 Il fruitore ottiene bonus +5 ai Tiri Salvezza contro effetti di [CECITÀ], [SORDITÀ], [INFERMITÀ] e [NAUSEA]. Se il fruitore è già sotto l’influenza di uno o più di questi effetti, può ripetere immediatamente il Tiro Salvezza con +5 per porvi termine. L’effetto dura 10 minuti per livello.
@@ -679,7 +679,7 @@ Il corpo del fruitore assume i tratti dell’incorporeo: può muoversi attravers
 Spezza-fattura (Liv. 6)
 Il mutageno rimuove un singolo effetto di [MALEDIZIONE] presente sul fruitore ma non lo aiuta a liberarsi degli oggetti maledetti.
 Svincolante [concentrato] (Liv. 8)
-Il fruitore può muoversi e attaccare normalmente per tutta la durata, anche se si trova sotto l’effetto di un incantesimo che normalmente gli renderebbe il movimento impossibile, come Lentezza, Nebbia solida, Paralisi o Ragnatela*. Il fruitore resiste automaticamente a qualsiasi manovra di Lottare e supera tutte le manovre di Lottare o di Artista della fuga per non essere più in lotta o immobilizzato. Il fruitore può anche muoversi e attaccare normalmente sott’acqua. L’effetto dura 10 minuti per livello.
+Il fruitore può muoversi e attaccare normalmente per tutta la durata, anche se si trova sotto l’effetto di un incantesimo che normalmente gli renderebbe il movimento impossibile, come Lentezza, Nebbia solida, Paralisi o Ragnatela. Il fruitore resiste automaticamente a qualsiasi manovra di Lottare e supera tutte le manovre di Lottare o di Artista della fuga per non essere più in lotta o immobilizzato. Il fruitore può anche muoversi e attaccare normalmente sott’acqua. L’effetto dura 10 minuti per livello.
 Telepatico [concentrato] (Liv. 10)
 Quando si utilizza questo mutageno si sceglie un fruitore principale al quale viene iniettata la prima dose. Questo mutageno è in grado di creare un legame telepatico fra i vari fruitori, ognuno dei quali deve avere un punteggio di Intelligenza pari a 3 o superiore. Le creature possono comunicare mentalmente tra loro attraverso questo legame come se stessero parlando normalmente. I fruitori beneficiano del legame solo quando si trovano entro 50 m dal fruitore principale. L’effetto dura 10 minuti per livello.
 Tentacolare (Liv. 4)
@@ -1306,8 +1306,14 @@ Speciale: Questa modifica non può essere applicata ad una bomba alchemica già 
 Esplosione lineare [modifica +0] (bombe)
 Una bomba alchemica così modificata applica gli effetti dello spargimento in un una linea retta di 4,5 m, considerando la prima casella come quella di impatto diretto. Lo spargimento è indicativamente nella direzione in cui si scaglia la bomba alchemica. Se il bersaglio occupa più di una singola casella, quella più vicina all’alchimista è la prima a essere influenzata.
 Speciale: Questa modifica non può essere applicata ad una bomba alchemica già modificata con Esplosione conica o Esplosione ampliata. Se la bomba è stata modificata con Mega-esplosione, la linea diventa di 18 m.
+Famiglio tumorale (mutageni)
+Requisiti: Alchimista mutagenista di 1° livello.
+L’alchimista fa crescere sul proprio corpo, di solito sulla schiena o sul ventre, un tumore di taglia minuscola. Come azione standard il tumore si stacca e si muove come una creatura indipendente, con l’aspetto di un animale intelligente non volante di taglia minuscola scelto quando si seleziona la dote; come azione standard può riattaccarsi all’alchimista. Attaccato o staccato, il tumore è il famiglio dell’alchimista e, finché è attaccato, ha Guarigione rapida 5.
+Il famiglio tumorale ha le statistiche e le capacità speciali del famiglio dell’arcanista (vedi privilegi di classe dell’arcanista), con il livello di alchimista al posto del livello di arcanista; non ottiene Vettore arcano né Serbatoio vivente. I mutageni dell’alchimista contano come incantesimi per Condividere incantesimi e Trasmettere incantesimi a contatto.
+Se il famiglio tumorale muore o va perduto, l’alchimista può farne crescere uno nuovo dopo una settimana, con un rituale di 8 ore del valore di 200 mo per livello di alchimista.
+Speciale: Con questa dote l’alchimista può scegliere il talento Muori per il tuo padrone (vedi Volume 5 – Libro dei Talenti).
 Fede tossica (veleni)
-Requisiti: Alchimista tossicologo di 10° livello; Devozione a Morathi o a Khaine (vedi Volume 3 – Divinità).
+Requisiti: Alchimista tossicologo di 10° livello; Devozione ad Achaekek o a Calistria (vedi Volume 3 – Divinità).
 Tre volte al giorno, l’alchimista si può affidare alla propria fede affinché il veleno permanga sull’arma o sulla munizione. Se ciò accade, dopo aver colpito un nemico con un’arma avvelenata, c’è il 33% che la dose non venga consumata.
 Speciale: Questa dote può essere selezionata più volte.
 Formulario alchemico espanso
