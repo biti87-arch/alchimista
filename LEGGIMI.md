@@ -24,3 +24,6 @@ Le icone si rigenerano con `python3 sorgenti/icone.py`.
 
 ## Decisioni di design
 Vedi `Alchimista_app_design_v3.md`.
+
+## Licenza
+Si può scaricare, usare e modificare gratuitamente; il programma e i testi originali non si possono vendere. Le regole di gioco sono distribuite con la Open Game License 1.0a. Dettagli in [LICENZE.md](LICENZE.md), testo completo in [OGL.md](OGL.md).
